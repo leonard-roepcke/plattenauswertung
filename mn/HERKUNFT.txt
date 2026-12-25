@@ -1,0 +1,2 @@
+Moss & Night v2.0.0, kopiert aus leonard-roepcke/website-style-library.
+Nicht bearbeiten. Aktualisieren: dist/moss-night.{css,js} und dist/fonts erneut kopieren.
